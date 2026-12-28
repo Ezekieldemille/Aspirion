@@ -13,8 +13,8 @@ draft: false
 </div>
 <h3 class="bh-group-heading">Foundations</h3>
 <details class="bh-entry">
-<summary>On the Irreducible Virtues</summary>
-<div class="bh-answer"><p><strong>Truth, Struggle, and Becoming</strong> are Aspirion's three irreducible virtues. They orient the way Aspirion approaches understanding, difficulty, and human development.</p><p><a href="/irreducibles/">Read the article</a></p></div>
+<summary>On the Cardinal Virtues of Aspirion</summary>
+<div class="bh-answer"><p><strong>Truth, Struggle, and Becoming</strong> are Aspirion's three cardinal virtues. The search for a moral foundation led me to Truth. Struggle and Becoming grew out of my commitment to live by it.</p><p><a href="/cardinal-virtues/">Read the overview</a></p></div>
 </details>
 <details class="bh-entry">
 <summary>On Values</summary>
@@ -22,7 +22,7 @@ draft: false
 </details>
 <details class="bh-entry">
 <summary>On the Three Paths</summary>
-<div class="bh-answer"><p><strong>Self-Discovery, Self-Development, and Community Building</strong> are Aspirion's three paths. They are related to the irreducible virtues, but are not the same framework.</p><p><a href="/three-paths/">Read the article</a></p></div>
+<div class="bh-answer"><p><strong>Self-Discovery, Self-Development, and Community Building</strong> are Aspirion's three paths. They are related to the cardinal virtues, but are not the same framework.</p><p><a href="/three-paths/">Read the article</a></p></div>
 </details>
 <h3 class="bh-group-heading">Understanding Reality</h3>
 <details class="bh-entry">
@@ -56,7 +56,7 @@ draft: false
 <h3 class="bh-group-heading">Identity</h3>
 <details class="bh-entry">
 <summary>What is Aspirion?</summary>
-<div class="bh-answer"><p>Aspirion is a nonsupernatural religion that uses religious language, reflection, and practice to support human development and community building. Its three irreducible virtues are Truth, Struggle, and Becoming; its three paths are Self-Discovery, Self-Development, and Community Building.</p><p>Aspirion is presented as a living philosophy to examine and practice, not a claim that every question about reality has already been settled.</p></div>
+<div class="bh-answer"><p>Aspirion is a nonsupernatural religion that uses religious language, reflection, and practice to support human development and community building. Its three cardinal virtues are Truth, Struggle, and Becoming. Its three paths are Self-Discovery, Self-Development, and Community Building.</p><p>Aspirion is presented as a living philosophy to examine and practice, not a claim that every question about reality has already been settled.</p></div>
 </details>
 <details class="bh-entry">
 <summary>Is Aspirion a religion?</summary>
@@ -98,7 +98,7 @@ draft: false
 </details>
 <details class="bh-entry">
 <summary>Where should I start?</summary>
-<div class="bh-answer"><p>Start with the irreducible virtues, then consider the three paths. The articles on reality and aspirils establish the philosophical background for Aspirion's religious vocabulary, while the articles on worship, prayer, and altars explore practical expression.</p><p>You can also begin with whichever question on this page matters most to you. There is no need to pretend to understand or agree with something you have not yet examined.</p></div>
+<div class="bh-answer"><p>Start with the <a href="/cardinal-virtues/">cardinal virtues</a>, then consider the three paths. The articles on reality and aspirils establish the philosophical background for Aspirion's religious vocabulary, while the articles on worship, prayer, and altars explore practical expression.</p><p>You can also begin with whichever question on this page matters most to you. There is no need to pretend to understand or agree with something you have not yet examined.</p></div>
 </details>
 </section>
 </div>

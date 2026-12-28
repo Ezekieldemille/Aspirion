@@ -2,6 +2,7 @@ baseURL = "https://aspirion.org/"
 locale = "en-us"
 title = "Aspirion"
 theme = 'aspirion'
+ignoreFiles = ['\.md\.(bak|backup(-[0-9-]+)?)$']
 
 [markup]
   [markup.goldmark]
