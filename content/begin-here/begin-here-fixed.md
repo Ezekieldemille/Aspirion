@@ -14,7 +14,7 @@ draft: false
 <h3 class="bh-group-heading">Foundations</h3>
 <details class="bh-entry">
 <summary>On the Cardinal Virtues of Aspirion</summary>
-<div class="bh-answer"><p><strong>Truth, Struggle, and Becoming</strong> are Aspirion's three cardinal virtues. The search for a moral foundation led me to Truth. Struggle and Becoming grew out of my commitment to live by it.</p><p><a href="/cardinal-virtues/">Read the overview</a></p></div>
+<div class="bh-answer"><p><strong>Truth, Struggle, and Becoming</strong> are Aspirion's three cardinal virtues. The search for a moral foundation led me to Truth. Struggle and Becoming grew out of my commitment to live by it.</p><p><a href="/cardinal-virtues/">Read the article</a></p></div>
 </details>
 <details class="bh-entry">
 <summary>On Values</summary>
