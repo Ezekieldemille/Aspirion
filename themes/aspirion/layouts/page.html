@@ -5,7 +5,7 @@
     {{ with .Params.kind }}<p class="eyebrow">{{ . }}</p>{{ end }}
     <h1>{{ .Title }}</h1>
     {{ with .Description }}<p class="article-description">{{ . }}</p>{{ end }}
-    {{ if not .Date.IsZero }}<p class="article-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ if gt .ReadingTime 0 }}<span aria-hidden="true"> · </span>{{ .ReadingTime }} min read{{ end }}</p>{{ end }}
+    {{ if and (not .Date.IsZero) (not .Params.dateAsTitle) }}<p class="article-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ if gt .ReadingTime 0 }}<span aria-hidden="true"> · </span>{{ .ReadingTime }} min read{{ end }}</p>{{ end }}
   </header>
   <div class="prose article-body">{{ .Content }}</div>
   <div class="article-ending" aria-hidden="true">✦</div>

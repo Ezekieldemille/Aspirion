@@ -4,4 +4,4 @@ description: "The writings at the heart of Aspirion."
 draft: false
 ---
 
-Four collections of essays, musings, poetry, and prose.
+Five collections of essays, musings, progress notes, poetry, and prose.
