@@ -86,28 +86,19 @@
 </section>
 
 
-<!-- AUTOMATIC FEATURED WRITING -->
-{{/* Preserve the existing featured article selection. */}}
-{{ $featured := false }}
-{{ $featuredCandidates := where site.RegularPages "Params.featured" true }}
-{{ range first 1 $featuredCandidates.ByLastmod.Reverse }}
-  {{ $featured = . }}
-{{ end }}
+<!-- EDITOR'S SELECTION -->
+{{ $writings := where site.RegularPages "Section" "library" }}
+{{ $picks := where $writings "Params.featured" true }}
+{{ if gt (len $picks) 1 }}{{ warnf "Multiple featured writings. Showing the first by title." }}{{ end }}
 
-{{ if not $featured }}
-  {{ $libraryWritings := where site.RegularPages "Section" "library" }}
-  {{ range first 1 $libraryWritings.ByLastmod.Reverse }}
-    {{ $featured = . }}
-  {{ end }}
-{{ end }}
-
-<section class="section-wrap featured-section" aria-labelledby="featured-heading">
+<div class="section-wrap writing-overview">
+<section class="featured-section" aria-labelledby="featured-heading">
   <div class="section-heading">
     <p class="eyebrow">A WORK TO BEGIN WITH</p>
     <h2 id="featured-heading">Featured Writing</h2>
   </div>
 
-  {{ with $featured }}
+  {{ with index $picks.ByTitle 0 }}
   <article class="featured-work">
     <div class="featured-ornament" aria-hidden="true">&#10022;</div>
     <div class="featured-copy">
@@ -153,6 +144,54 @@
   {{ end }}
 </section>
 
+
+<!-- RECENT UPDATES -->
+<section class="recent-updates-section" aria-labelledby="recent-heading">
+  <div class="recent-inner">
+    <div class="section-heading">
+      <p class="eyebrow">WHAT'S NEW AROUND HERE</p>
+      <h2 id="recent-heading">Recently Updated</h2>
+
+    </div>
+
+    {{ $recent := first 3 (site.RegularPages.ByLastmod.Reverse) }}
+
+    {{ if gt (len $recent) 0 }}
+    <ol class="recent-list">
+      {{ range $recent }}
+      <li class="recent-item">
+        <a class="recent-item-link" href="{{ .RelPermalink }}">
+          <div class="recent-item-main">
+            <h3>{{ .Title }}</h3>
+            <p>
+              {{ with .CurrentSection }}
+                {{ .Title }}
+              {{ else }}
+                Aspirion
+              {{ end }}
+              {{ with .Params.kind }}
+                &middot; {{ . }}
+              {{ end }}
+            </p>
+          </div>
+
+          {{ if not .Lastmod.IsZero }}
+          <time datetime="{{ .Lastmod.Format "2006-01-02" }}">
+            {{ .Lastmod.Format "Jan 2, 2006" }}
+          </time>
+          {{ end }}
+        </a>
+      </li>
+      {{ end }}
+    </ol>
+    {{ else }}
+    <p class="empty-note">
+      The first updates will appear here as you publish.
+    </p>
+    {{ end }}
+  </div>
+</section>
+</div>
 
 <!-- FREQUENTLY ASKED QUESTIONS -->
 <section class="section-wrap" aria-labelledby="faq-heading">
@@ -291,55 +330,6 @@
       <span class="card-link">Browse this collection &rarr;</span>
     </a>
 
-  </div>
-</section>
-
-
-
-<!-- RECENT UPDATES -->
-<section class="recent-updates-section" aria-labelledby="recent-heading">
-  <div class="section-wrap recent-inner">
-    <div class="section-heading">
-      <p class="eyebrow">WHAT'S NEW AROUND HERE</p>
-      <h2 id="recent-heading">Recently Updated</h2>
-      <p>The five most recently updated writings and pages across the website.</p>
-    </div>
-
-    {{ $recent := first 5 (site.RegularPages.ByLastmod.Reverse) }}
-
-    {{ if gt (len $recent) 0 }}
-    <ol class="recent-list">
-      {{ range $recent }}
-      <li class="recent-item">
-        <a class="recent-item-link" href="{{ .RelPermalink }}">
-          <div class="recent-item-main">
-            <h3>{{ .Title }}</h3>
-            <p>
-              {{ with .CurrentSection }}
-                {{ .Title }}
-              {{ else }}
-                Aspirion
-              {{ end }}
-              {{ with .Params.kind }}
-                &middot; {{ . }}
-              {{ end }}
-            </p>
-          </div>
-
-          {{ if not .Lastmod.IsZero }}
-          <time datetime="{{ .Lastmod.Format "2006-01-02" }}">
-            {{ .Lastmod.Format "Jan 2, 2006" }}
-          </time>
-          {{ end }}
-        </a>
-      </li>
-      {{ end }}
-    </ol>
-    {{ else }}
-    <p class="empty-note">
-      The first updates will appear here as you publish.
-    </p>
-    {{ end }}
   </div>
 </section>
 

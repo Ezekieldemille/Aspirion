@@ -3,6 +3,7 @@ title = "Dandelion Crowns"
 date = 2026-11-18T22:10:40-07:00
 lastmod = 2026-11-18T22:10:40-07:00
 draft = false
+tags = ["Faith and Doubt", "Compassion", "Ethics"]
 genre = "Poetry"
 +++
 

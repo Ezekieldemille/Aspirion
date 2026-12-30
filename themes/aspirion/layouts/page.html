@@ -9,6 +9,9 @@
   </header>
   <div class="prose article-body">{{ .Content }}</div>
   <div class="article-ending" aria-hidden="true">✦</div>
+  {{ if eq .Section "library" }}
+    {{ partial "related.html" . }}
+  {{ end }}
   <a class="return-link" href="{{ "/" | relURL }}">&larr; Return home</a>
 </article>
 {{ end }}

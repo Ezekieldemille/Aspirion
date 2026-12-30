@@ -2,6 +2,7 @@
 date = 2026-12-27
 url = '/cardinal-virtues/'
 draft = false
+tags = ["Truth", "Struggle", "Becoming", "Faith and Doubt", "Ethics"]
 title = 'On the Cardinal Virtues of Aspirion'
 aliases = ['/irreducibles/']
 description = 'Truth, Struggle, and Becoming are the three cardinal virtues of Aspirion.'

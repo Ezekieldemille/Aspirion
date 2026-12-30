@@ -1,6 +1,8 @@
 +++
 title = "All may fail, but you shall stand"
 draft = false
+featured = true
+tags = ["Truth", "Struggle", "Becoming", "Compassion"]
 slug = "all-may-fail-but-you-shall-stand"
 +++
 

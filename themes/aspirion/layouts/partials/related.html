@@ -1,0 +1,32 @@
+{{ $tags := apply (.Params.tags | default slice) "lower" "." | uniq }}
+{{ with $tags }}
+  <nav class="article-tags" aria-label="Article tags">
+    {{ range $.GetTerms "tags" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
+  </nav>
+
+  {{/* Jaccard similarity = shared tags divided by distinct tags across both works. */}}
+  {{ $matches := slice }}
+  {{ range (where site.RegularPages "Section" "library").ByTitle }}
+    {{ if ne .RelPermalink $.RelPermalink }}
+      {{ $other := apply (.Params.tags | default slice) "lower" "." | uniq }}
+      {{ $shared := intersect $tags $other }}
+      {{ if $shared }}
+        {{ $score := div (float (len $shared)) (len (union $tags $other)) }}
+        {{ $matches = $matches | append (dict "page" . "score" $score "shared" $shared) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ with first 2 (sort $matches "score" "desc") }}
+    <section class="related-writing" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Writing</h2>
+      <div class="related-links">
+        {{ range . }}
+          <a href="{{ .page.RelPermalink }}">
+            <h3>{{ .page.Title }} &rarr;</h3>
+            <span>{{ range $i, $term := .shared }}{{ if $i }} · {{ end }}{{ $term | title }}{{ end }}</span>
+          </a>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+{{ end }}
